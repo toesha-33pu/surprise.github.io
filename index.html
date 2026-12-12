@@ -9,7 +9,6 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-
 body{
   margin:0;
   font-family:'Segoe UI',Arial,sans-serif;
@@ -20,23 +19,18 @@ body{
   overflow-x:hidden;
   transition:background .5s;
 }
-
 body.night{
   background:linear-gradient(145deg,#030311,#17112e,#35152f);
 }
-
-header{padding:55px 18px 35px}
-
+header{padding:50px 18px 35px}
 h1{
   color:#ffc0d8;
   font-size:clamp(32px,7vw,54px);
   text-shadow:0 0 25px #ff438b;
 }
-
 h2{color:#ffbfd8}
 p{line-height:1.8}
 .subtitle{color:#ffe0eb}
-
 section{
   width:min(92%,680px);
   margin:25px auto;
@@ -47,7 +41,6 @@ section{
   box-shadow:0 10px 35px #0003;
   backdrop-filter:blur(8px);
 }
-
 button,.photo-label{
   display:inline-block;
   border:0;
@@ -62,23 +55,16 @@ button,.photo-label{
   box-shadow:0 5px 18px #ff347d35;
   transition:.25s;
 }
-
 button:hover,.photo-label:hover{
   transform:translateY(-3px) scale(1.03);
 }
-
 .gift{
   font-size:95px;
   cursor:pointer;
   animation:bounce 1.3s infinite;
 }
-
-@keyframes bounce{
-  50%{transform:translateY(-12px)}
-}
-
+@keyframes bounce{50%{transform:translateY(-12px)}}
 .hidden{display:none!important}
-
 .message{
   padding:18px;
   margin-top:18px;
@@ -87,12 +73,10 @@ button:hover,.photo-label:hover{
   border:1px solid #ffabc944;
   animation:fade .5s ease;
 }
-
 @keyframes fade{
   from{opacity:0;transform:translateY(12px)}
   to{opacity:1;transform:translateY(0)}
 }
-
 .photo{
   width:100%;
   max-width:320px;
@@ -104,16 +88,12 @@ button:hover,.photo-label:hover{
   margin:12px auto;
   display:block;
 }
-
-.photo-label{
-  display:inline-block;
-}
-
+.photo-label{display:inline-block}
 input[type=range]{
   width:85%;
   accent-color:#ff397b;
 }
-
+input[type=file]{display:none}
 .heart{
   position:fixed;
   bottom:-40px;
@@ -121,14 +101,9 @@ input[type=range]{
   pointer-events:none;
   animation:rise 4s linear forwards;
 }
-
 @keyframes rise{
-  to{
-    transform:translateY(-110vh) rotate(360deg);
-    opacity:0;
-  }
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
 }
-
 #fireworks{
   position:fixed;
   inset:0;
@@ -137,7 +112,6 @@ input[type=range]{
   pointer-events:none;
   z-index:40;
 }
-
 .badge{
   display:inline-block;
   padding:8px 14px;
@@ -145,17 +119,8 @@ input[type=range]{
   border-radius:25px;
   color:#ffd8e7;
 }
-
-footer{
-  padding:35px 15px;
-  color:#ffc4d9;
-}
-
-.small{
-  font-size:13px;
-  color:#ffd9e7;
-}
-
+footer{padding:35px 15px;color:#ffc4d9}
+.small{font-size:13px;color:#ffd9e7}
 .song-card{
   border:1px solid #ffabc955;
   background:#ff397b15;
@@ -163,133 +128,60 @@ footer{
   padding:20px 12px;
   margin-top:18px;
 }
-
-.song-icon{
-  font-size:54px;
-  animation:bounce 2s infinite;
-}
-
-input[type=file]{display:none}
 </style>
 </head>
 
 <body>
-
 <canvas id="fireworks"></canvas>
 
 <header>
   <div style="font-size:38px">💌 💗 🎀 💗 💌</div>
-
   <p class="badge">A LITTLE WORLD MADE JUST FOR YOU</p>
-
   <h1>Hussnain Shah ❤️</h1>
-
-  <p class="subtitle">
-    This little surprise is made especially for you. 🥹💖
-  </p>
-
+  <p class="subtitle">This little surprise is made especially for you. 🥹💖</p>
   <p>Every heart here has a little message for you. 💕</p>
-
   <button onclick="startSurprise()">OPEN YOUR SURPRISE 💝</button>
 </header>
 
 <section>
   <h2>🎁 A Little Gift For You</h2>
   <p>Tap the gift box, Hussnain! What's inside? 👀</p>
-
   <div class="gift" onclick="openGift()">🎁</div>
 
   <div id="giftMessage" class="message hidden">
     <h2>Surprise, Hussnain Shah! 💖</h2>
-
-    <p>
-      Out of all the people in this world,
-      you deserve a little extra happiness today. 🌸
-    </p>
-
+    <p>You deserve a little extra happiness today. 🌸</p>
     <p>And now, here's something from the heart... 💌</p>
-
     <button onclick="showLove()">DISCOVER MY SECRET ❤️</button>
   </div>
 </section>
 
 <section>
   <h2>📸 A Special Memory</h2>
-
-  <p>
-    Choose a favorite photo from your phone or computer. 💗
-  </p>
+  <p>Choose a favorite photo from your device. 💗</p>
 
   <label for="photoPicker" class="photo-label">
     📸 SELECT YOUR FAVORITE PHOTO
   </label>
+  <input id="photoPicker" type="file" accept="image/*"
+         onchange="previewPhoto(event)">
 
-  <input
-    id="photoPicker"
-    type="file"
-    accept="image/*"
-    onchange="previewPhoto(event)"
-  >
-
-  <img
-    id="photoPreview"
-    class="photo hidden"
-    alt="Your selected memory"
-  >
-
-  <p id="photoMessage" class="small">
-    Your selected photo will appear here. 💕
-  </p>
+  <img id="photoPreview" class="photo hidden" alt="Your selected photo">
+  <p id="photoMessage" class="small">Your selected photo will appear here. 💕</p>
 </section>
 
 <section>
   <h2>🎵 Our Little Music Corner</h2>
-
   <p>A song to make this surprise even more special. 💗</p>
 
   <div class="song-card">
-    <div class="song-icon">🎶</div>
-
+    <div style="font-size:54px">🎶 💖 🎧</div>
     <h2>Saiyaara ❤️</h2>
-
     <p>Our little love melody ✨</p>
-
-    <button onclick="openSong()">
-      🎧 LISTEN TO SAIYAARA
-    </button>
+    <button onclick="openSong()">🎧 LISTEN TO SAIYAARA</button>
   </div>
-
-  <p class="small">
-    Tap the button to find the song on YouTube. 🎵
-  </p>
+  <p class="small">Tap above to find the song on YouTube.</p>
 </section>
 
 <section>
-  <h2>❤️ Three Little Words</h2>
-
-  <p>Hussnain, tap the button to reveal the secret. 💋</p>
-
-  <button onclick="showLove()">TAP ME 💘</button>
-
-  <div id="loveMessage" class="message hidden">
-    <h1>I LOVE YOU ❤️‍🔥</h1>
-    <h2>Hussnain Shah 💗</h2>
-
-    <p>
-      You make ordinary moments feel special.
-      Sending you a million virtual hugs and kisses! 🫂💋
-    </p>
-  </div>
-
-  <button onclick="speakLove()">🔊 SAY IT OUT LOUD</button>
-</section>
-
-<section>
-  <h2>💌 A Secret Letter</h2>
-
-  <p>Some feelings deserve their own little letter. 💗</p>
-
-  <button onclick="toggleLetter()">OPEN MY LETTER 💌</button>
-
-  <div id="letter" class="message hidden">
-   
+  <h2>❤️ Three Little Words</
