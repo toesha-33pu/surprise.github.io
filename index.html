@@ -1,459 +1,559 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Love Surprise ❤️</title>
+<title>For Hussnain Shah ❤️</title>
 
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial,sans-serif;
+  color:#fff;
+  text-align:center;
+  background:linear-gradient(145deg,#17030c,#501027,#a51e50);
+  min-height:100vh;
+  overflow-x:hidden;
+  transition:background .5s;
 }
 
-:root {
-  --pink: #ff8fab;
-  --light: #ffe0eb;
-  --dark: #3a0925;
+body.night{
+  background:linear-gradient(145deg,#030311,#17112e,#35152f);
 }
 
-body {
-  font-family: Georgia, serif;
-  color: white;
-  text-align: center;
-  min-height: 100vh;
-  background: linear-gradient(145deg, #190014, #591638, #bd4779);
-  overflow-x: hidden;
+header{padding:65px 18px 35px}
+
+h1{
+  color:#ffc0d8;
+  font-size:clamp(32px,7vw,54px);
+  text-shadow:0 0 25px #ff438b;
 }
 
-section {
-  padding: 65px 18px;
+h2{color:#ffbfd8}
+p{line-height:1.8}
+.subtitle{color:#ffe0eb}
+
+section{
+  width:min(92%,680px);
+  margin:25px auto;
+  padding:28px 20px;
+  border:1px solid #ffffff30;
+  border-radius:25px;
+  background:#ffffff0d;
+  box-shadow:0 10px 35px #0003;
+  backdrop-filter:blur(8px);
 }
 
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+button{
+  border:0;
+  border-radius:30px;
+  padding:13px 22px;
+  margin:7px;
+  background:linear-gradient(90deg,#ff347d,#ff76a5);
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 5px 18px #ff347d35;
+  transition:.25s;
 }
 
-h1 {
-  color: #ffd6e4;
-  font-size: clamp(2.4rem, 8vw, 4.5rem);
-  margin: 22px 0;
-  text-shadow: 0 0 20px #ff8fab55;
+button:hover{
+  transform:translateY(-3px) scale(1.03);
 }
 
-h2 {
-  color: #ffd6e4;
-  margin-bottom: 20px;
+.gift{
+  font-size:95px;
+  cursor:pointer;
+  animation:bounce 1.3s infinite;
 }
 
-p {
-  font-size: 1.05rem;
-  line-height: 1.9;
+@keyframes bounce{
+  50%{transform:translateY(-12px)}
 }
 
-.subtitle {
-  max-width: 600px;
-  margin: 10px auto 22px;
+.hidden{display:none!important}
+
+.message{
+  padding:18px;
+  margin-top:18px;
+  border-radius:18px;
+  background:#ff397b20;
+  border:1px solid #ffabc944;
+  animation:fade .5s ease;
 }
 
-button {
-  padding: 14px 25px;
-  margin: 10px;
-  border: 1px solid #fff6;
-  border-radius: 40px;
-  background: linear-gradient(135deg, #ffb4ca, #ff709d);
-  color: #4b102b;
-  font-size: 1rem;
-  font-weight: bold;
-  cursor: pointer;
-  box-shadow: 0 6px 22px #0003;
-  transition: transform .25s, box-shadow .25s;
+@keyframes fade{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
 }
 
-button:hover {
-  transform: translateY(-3px) scale(1.03);
-  box-shadow: 0 8px 25px #ff8fab55;
+.photo{
+  width:100%;
+  max-width:320px;
+  max-height:420px;
+  object-fit:contain;
+  border:3px solid #ffb6d0;
+  border-radius:22px;
+  box-shadow:0 0 25px #ff397b40;
+  margin:12px auto;
+  display:block;
 }
 
-.card {
-  max-width: 650px;
-  margin: 22px auto;
-  padding: 28px 20px;
-  border-radius: 26px;
-  background: #ffffff10;
-  border: 1px solid #ffffff35;
-  box-shadow: 0 12px 35px #0002;
-  backdrop-filter: blur(10px);
+audio{
+  width:100%;
+  margin-top:12px;
 }
 
-.hidden {
-  display: none !important;
+input[type=range]{
+  width:85%;
+  accent-color:#ff397b;
 }
 
-.photo {
-  display: block;
-  width: min(100%, 350px);
-  max-height: 430px;
-  object-fit: cover;
-  margin: 22px auto;
-  border-radius: 22px;
-  border: 3px solid #ffd6e4;
-  box-shadow: 0 8px 28px #0004;
+.heart{
+  position:fixed;
+  bottom:-40px;
+  z-index:50;
+  pointer-events:none;
+  animation:rise 4s linear forwards;
 }
 
-audio {
-  width: 100%;
-  margin: 22px 0;
-}
-
-.letter {
-  white-space: pre-line;
-  margin-top: 20px;
-  line-height: 2;
-  color: #fff0f5;
-}
-
-#loveMessage {
-  margin: 30px auto 0;
-  padding: 24px 10px;
-  border-radius: 22px;
-  background: #ff8fab15;
-  border: 1px solid #ffb4ca88;
-  animation: appear .7s ease;
-}
-
-#loveMessage h1 {
-  color: #ffb4ca;
-  font-size: clamp(2.5rem, 9vw, 4.5rem);
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: scale(.65); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-.heart {
-  position: fixed;
-  bottom: -45px;
-  z-index: 20;
-  pointer-events: none;
-  animation: floatHeart 5s linear forwards;
-}
-
-@keyframes floatHeart {
-  to {
-    transform: translateY(-115vh) rotate(360deg);
-    opacity: 0;
+@keyframes rise{
+  to{
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
   }
 }
 
-footer {
-  padding: 35px 15px;
-  color: #ffd6e4;
+#fireworks{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:40;
 }
 
-.small {
-  opacity: .85;
-  font-size: .9rem;
+.badge{
+  display:inline-block;
+  padding:8px 14px;
+  border:1px solid #ffabc9;
+  border-radius:25px;
+  color:#ffd8e7;
+}
+
+footer{
+  padding:35px 15px;
+  color:#ffc4d9;
+}
+
+.small{
+  font-size:13px;
+  color:#ffd9e7;
 }
 </style>
 </head>
 
 <body>
 
-<!-- WELCOME -->
-<section class="hero">
-  <div style="font-size:54px">💌 💗 ✨</div>
+<canvas id="fireworks"></canvas>
 
-  <p>HEY, YOU! THIS IS FOR YOU ❤️</p>
+<header>
+  <div style="font-size:38px">💌 💗 🎀 💗 💌</div>
 
-  <h1>A Little<br>Love Surprise</h1>
+  <p class="badge">A LITTLE WORLD MADE JUST FOR YOU</p>
+
+  <h1>Hussnain Shah ❤️</h1>
 
   <p class="subtitle">
-    Someone made a little corner of the internet
-    just to put a smile on your face. 💕
+    This little surprise is made especially for you. 🥹💖
   </p>
 
-  <button onclick="goTo('memories')">
-    OPEN YOUR SURPRISE 💖
+  <p>Every heart here has a little message for you. 💕</p>
+
+  <button onclick="startSurprise()">
+    OPEN YOUR SURPRISE 💝
   </button>
+</header>
 
-  <p class="small">A little surprise, with a lot of love.</p>
-</section>
+<section>
+  <h2>🎁 A Little Gift For You</h2>
 
-<!-- PHOTO -->
-<section id="memories">
-  <h2>📸 A Little Memory</h2>
+  <p>Tap the gift box, Hussnain! What's inside? 👀</p>
 
-  <div class="card">
-    <p>Some pictures hold feelings that words cannot explain. 💗</p>
+  <div class="gift" onclick="openGift()">🎁</div>
 
-    <img
-      src="./love.jpg"
-      class="photo"
-      alt="A special memory"
-      onerror="this.style.display='none';document.getElementById('photoError').classList.remove('hidden')"
-    >
+  <div id="giftMessage" class="message hidden">
+    <h2>Surprise, Hussnain Shah! 💖</h2>
 
-    <p id="photoError" class="hidden">
-      ছবিটি পাওয়া যায়নি। love.jpg ফাইলটি index.html-এর
-      একই ফোল্ডারে আপলোড করো।
-    </p>
-
-    <p>You make ordinary moments feel a little more special. ✨</p>
-  </div>
-</section>
-
-<!-- MUSIC -->
-<section id="music">
-  <h2>🎵 A Song For You</h2>
-
-  <div class="card">
     <p>
-      Put on your headphones, press play,
-      and enjoy this little moment. 🎧💗
+      Out of all the people in this world,
+      you deserve a little extra happiness today. 🌸
     </p>
 
-    <audio id="song" controls loop preload="metadata">
-      <source src="./love.mp3" type="audio/mpeg">
-      Your browser does not support audio.
-    </audio>
-
-    <p id="songError" class="small"></p>
-    <p class="small">A little melody, a little love. 🎶</p>
-  </div>
-</section>
-
-<!-- SECRET LETTER -->
-<section id="letter">
-  <h2>💌 A Secret Letter</h2>
-
-  <div class="card">
-    <p>There are a few words waiting just for you...</p>
-
-    <button id="letterButton" onclick="toggleLetter()">
-      OPEN MY SECRET LETTER 💌
-    </button>
-
-    <div id="letterText" class="letter hidden">
-To someone special 💗
-
-Maybe I don't always know the perfect words to say,
-but I hope this little surprise makes you smile.
-
-Some people make the world feel warmer
-just by being part of it.
-
-You deserve kindness, happiness,
-beautiful memories, and all the little things
-that make your heart feel full.
-
-So here's a tiny reminder for you:
-
-You matter.
-You are appreciated.
-And someone wanted to make you smile today. ❤️
-
-Sending you a little love and a big hug! 🤗
-    </div>
-  </div>
-</section>
-
-<!-- THREE LITTLE WORDS -->
-<section id="threeWords">
-  <h2>💗 Three Little Words</h2>
-
-  <div class="card">
-    <p>
-      There's something hidden here.
-      Are you ready to discover it? 🫣💕
-    </p>
+    <p>And now, here's something from the heart... 💌</p>
 
     <button onclick="showLove()">
-      TAP ME 💘
+      DISCOVER MY SECRET ❤️
     </button>
-
-    <div id="loveMessage" class="hidden">
-      <div style="font-size:48px">💗 💋 💗</div>
-
-      <h1>I LOVE YOU ❤️‍🔥</h1>
-
-      <p>
-        You make my heart smile in the sweetest way.
-        If I could send you one thing right now,
-        it would be the biggest hug and a thousand kisses. 😘
-      </p>
-
-      <button onclick="speakLove()">
-        🔊 HEAR MY LOVE
-      </button>
-
-      <button onclick="hearts(45)">
-        SEND ME HEARTS 💞
-      </button>
-    </div>
   </div>
 </section>
 
-<!-- LOVE METER -->
-<section id="loveMeter">
-  <h2>💞 A Little Love Meter</h2>
+<section>
+  <h2>📸 A Special Memory</h2>
 
-  <div class="card">
-    <p>How much love can fit in one little webpage?</p>
+  <p>A little picture to make this surprise more personal. 💗</p>
 
-    <h1 id="percent">100%</h1>
+  <img
+    class="photo"
+    src="./pic.jpg"
+    alt="A special memory for Hussnain Shah"
+    onerror="this.style.display='none';document.getElementById('imageError').classList.remove('hidden')"
+  >
 
-    <input
-      aria-label="Love meter"
-      type="range"
-      min="0"
-      max="100"
-      value="100"
-      style="width:min(85%,300px);accent-color:#ff8fab"
-      oninput="document.getElementById('percent').textContent=this.value+'%'"
-    >
-
-    <p>Plot twist: this meter cannot measure everything. ❤️</p>
-  </div>
+  <p id="imageError" class="hidden small">
+    The photo could not load. Check that pic.jpg is in the same
+    folder as index.html, with the exact same spelling.
+  </p>
 </section>
 
-<!-- FINAL SURPRISE -->
-<section id="final">
-  <h2>✨ One Last Little Surprise</h2>
+<section>
+  <h2>🎵 Our Little Music Corner</h2>
 
-  <div class="card">
+  <p>Play the song and enjoy your little surprise. 🎶❤️</p>
+
+  <audio id="music" controls loop preload="metadata">
+    <source src="./song.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <p class="small">
+    Press ▶ to play the song. Browsers usually require a tap before music starts.
+  </p>
+
+  <button onclick="playMusic()">
+    PLAY OUR SONG 🎶
+  </button>
+
+  <p id="musicStatus" class="small"></p>
+</section>
+
+<section>
+  <h2>❤️ Three Little Words</h2>
+
+  <p>Hussnain, tap the button to reveal the secret. 💋</p>
+
+  <button onclick="showLove()">TAP ME 💘</button>
+
+  <div id="loveMessage" class="message hidden">
+    <h1>I LOVE YOU ❤️‍🔥</h1>
+
+    <h2>Hussnain Shah 💗</h2>
+
     <p>
-      If this made you smile even a little,
-      then this little surprise did its job. 💗
+      You make ordinary moments feel special.
+      Sending you a million virtual hugs and kisses! 🫂💋
+    </p>
+  </div>
+
+  <button onclick="speakLove()">
+    🔊 SAY IT OUT LOUD
+  </button>
+</section>
+
+<section>
+  <h2>💌 A Secret Letter</h2>
+
+  <p>Some feelings deserve their own little letter. 💗</p>
+
+  <button onclick="toggleLetter()">
+    OPEN MY LETTER 💌
+  </button>
+
+  <div id="letter" class="message hidden">
+    <h2>My Dear Hussnain Shah, ❤️</h2>
+
+    <p>
+      If I could give you one thing in life, I would give you
+      the ability to see yourself through my eyes.
+      Then you would understand how special you are. 🥹
     </p>
 
-    <button onclick="hearts(60)">
-      FILL THE SCREEN WITH LOVE 💖
-    </button>
+    <p>
+      I hope your days are filled with happiness, your heart
+      is always peaceful, and your dreams come true.
+    </p>
+
+    <p>
+      No matter how simple this little surprise looks,
+      it comes with lots of love and warm wishes for you. 💕
+    </p>
+
+    <h2>Always sending you love! 💋</h2>
+
+    <p>For my special person, Hussnain Shah. 💖</p>
   </div>
+</section>
+
+<section>
+  <h2>💞 Measure The Love</h2>
+
+  <p>Move the slider and discover your love score! 💗</p>
+
+  <input
+    id="loveRange"
+    type="range"
+    min="0"
+    max="100"
+    value="100"
+    oninput="updateLove(this.value)"
+  >
+
+  <h1 id="loveScore">100% ❤️</h1>
+
+  <p id="loveText">INFINITE LOVE! ❤️‍🔥💋</p>
+</section>
+
+<section>
+  <h2>🌟 Make A Wish</h2>
+
+  <p>Close your eyes, make a wish, and tap below. 🌙</p>
+
+  <button onclick="makeWish()">MY WISH ✨</button>
+
+  <div id="wish" class="message hidden">
+    <h2>Dear Hussnain Shah 💖</h2>
+
+    <p>
+      May happiness find you wherever you go,
+      may your dreams become reality,
+      and may your heart always have reasons to smile. 🌸
+    </p>
+
+    <p>Sending you the warmest wishes! ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2>🎆 A Sky Full Of Love</h2>
+
+  <p>Let's fill the sky with hearts just for you! 💗</p>
+
+  <button onclick="celebrate()">CELEBRATE 🎉</button>
+
+  <button onclick="toggleNight()">🌙 NIGHT MODE</button>
+
+  <button onclick="hearts(45)">MORE HEARTS 💕</button>
 </section>
 
 <footer>
-  <p>Made with a little magic and lots of love. ❤️</p>
-  <p class="small">A surprise made just for you. 💌</p>
+  <div style="font-size:28px">💗 💌 💗</div>
+
+  <p>Made with love, especially for</p>
+
+  <h2>Hussnain Shah ❤️</h2>
+
+  <p class="small">
+    A little surprise, with lots of love. ✨
+  </p>
 </footer>
 
 <script>
-function goTo(id) {
-  document.getElementById(id).scrollIntoView({
-    behavior: "smooth"
-  });
+function startSurprise(){
+  document.getElementById("giftMessage")
+    .classList.remove("hidden");
+
+  hearts(25);
 }
 
-function hearts(amount = 25) {
-  const symbols = ["💗", "💖", "💕", "❤️", "💘", "💋", "✨"];
+function openGift(){
+  document.getElementById("giftMessage")
+    .classList.remove("hidden");
 
-  for (let i = 0; i < amount; i++) {
-    const heart = document.createElement("span");
-
-    heart.className = "heart";
-    heart.textContent = symbols[
-      Math.floor(Math.random() * symbols.length)
-    ];
-
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (18 + Math.random() * 28) + "px";
-    heart.style.animationDuration = (3 + Math.random() * 4) + "s";
-
-    document.body.appendChild(heart);
-
-    setTimeout(() => heart.remove(), 7500);
-  }
+  hearts(30);
 }
 
-function showLove() {
-  const message = document.getElementById("loveMessage");
-
-  message.classList.remove("hidden");
+function showLove(){
+  document.getElementById("loveMessage")
+    .classList.remove("hidden");
 
   hearts(35);
+}
 
-  message.scrollIntoView({
-    behavior: "smooth",
-    block: "center"
+function playMusic(){
+  const music = document.getElementById("music");
+  const status = document.getElementById("musicStatus");
+
+  music.play().then(()=>{
+    status.textContent =
+      "Now playing for Hussnain Shah ❤️🎶";
+  }).catch(()=>{
+    status.textContent =
+      "Song could not play. Check that song.mp3 exists in the same folder as index.html.";
   });
 }
 
-function toggleLetter() {
-  const letter = document.getElementById("letterText");
+function speakLove(){
+  showLove();
 
-  letter.classList.toggle("hidden");
+  if("speechSynthesis" in window){
+    speechSynthesis.cancel();
 
-  document.getElementById("letterButton").textContent =
-    letter.classList.contains("hidden")
-      ? "OPEN MY SECRET LETTER 💌"
-      : "CLOSE MY LETTER 💗";
+    const message = new SpeechSynthesisUtterance(
+      "Hussnain Shah, I love you!"
+    );
 
-  if (!letter.classList.contains("hidden")) {
-    letter.scrollIntoView({
-      behavior: "smooth",
-      block: "center"
+    message.lang = "en-US";
+    message.rate = 0.85;
+
+    speechSynthesis.speak(message);
+  }else{
+    alert("Hussnain Shah, I LOVE YOU! ❤️");
+  }
+}
+
+function toggleLetter(){
+  document.getElementById("letter")
+    .classList.toggle("hidden");
+
+  hearts(18);
+}
+
+function updateLove(value){
+  document.getElementById("loveScore").textContent =
+    value + "% ❤️";
+
+  let text = "A little love is in the air! 💕";
+
+  if(value >= 30)
+    text = "Sending you warm hugs! 🫂";
+
+  if(value >= 60)
+    text = "A heart full of love! 💖";
+
+  if(value >= 90)
+    text = "INFINITE LOVE FOR HUSSAIN! ❤️‍🔥💋";
+
+  document.getElementById("loveText").textContent = text;
+}
+
+function makeWish(){
+  document.getElementById("wish")
+    .classList.remove("hidden");
+
+  celebrate();
+}
+
+function toggleNight(){
+  document.body.classList.toggle("night");
+}
+
+function hearts(amount=20){
+  for(let i=0;i<amount;i++){
+    const el = document.createElement("span");
+
+    el.className = "heart";
+
+    el.textContent = [
+      "❤️","💗","💖","💕","💘","✨"
+    ][Math.floor(Math.random()*6)];
+
+    el.style.left = Math.random()*100 + "vw";
+
+    el.style.fontSize =
+      (18 + Math.random()*25) + "px";
+
+    el.style.animationDuration =
+      (3 + Math.random()*3) + "s";
+
+    document.body.appendChild(el);
+
+    setTimeout(()=>el.remove(),6500);
+  }
+}
+
+function celebrate(){
+  hearts(55);
+
+  const canvas = document.getElementById("fireworks");
+  const ctx = canvas.getContext("2d");
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const particles = [];
+
+  const colors = [
+    "#ff4f91",
+    "#ffd166",
+    "#ffffff",
+    "#ff8fab",
+    "#d9a7ff"
+  ];
+
+  for(let i=0;i<180;i++){
+    particles.push({
+      x:Math.random()*canvas.width,
+      y:Math.random()*canvas.height*.7,
+      vx:(Math.random()-.5)*7,
+      vy:(Math.random()-.5)*7,
+      life:55+Math.random()*35,
+      color:colors[
+        Math.floor(Math.random()*colors.length)
+      ]
+    });
+  }
+
+  let frame = 0;
+
+  function draw(){
+    ctx.clearRect(
+      0,0,canvas.width,canvas.height
+    );
+
+    particles.forEach(p=>{
+      if(p.life<=0) return;
+
+      ctx.globalAlpha = Math.min(1,p.life/35);
+      ctx.fillStyle = p.color;
+
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,3,0,Math.PI*2);
+      ctx.fill();
+
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += .035;
+      p.life--;
     });
 
-    hearts(15);
+    ctx.globalAlpha = 1;
+    frame++;
+
+    if(frame<85){
+      requestAnimationFrame(draw);
+    }else{
+      ctx.clearRect(
+        0,0,canvas.width,canvas.height
+      );
+    }
   }
+
+  draw();
 }
 
-function speakLove() {
-  if (!("speechSynthesis" in window)) {
-    alert("I LOVE YOU! ❤️");
-    return;
-  }
+window.addEventListener("resize",()=>{
+  const canvas = document.getElementById("fireworks");
 
-  speechSynthesis.cancel();
-
-  const message = new SpeechSynthesisUtterance(
-    "Hey, you. I just wanted to remind you that you are special. You deserve happiness, smiles, and all the love in the world. Sending you a big hug and lots of love."
-  );
-
-  message.lang = "en-US";
-  message.rate = 0.88;
-  message.pitch = 1.35;
-  message.volume = 1;
-
-  const voices = speechSynthesis.getVoices();
-
-  const preferred = /samantha|victoria|zira|karen|moira|ava|jenny/i;
-
-  const femaleVoice = voices.find(v =>
-    preferred.test(v.name) &&
-    v.lang.toLowerCase().startsWith("en")
-  );
-
-  const englishVoice = voices.find(v =>
-    v.lang.toLowerCase().startsWith("en")
-  );
-
-  if (femaleVoice) {
-    message.voice = femaleVoice;
-  } else if (englishVoice) {
-    message.voice = englishVoice;
-  }
-
-  speechSynthesis.speak(message);
-
-  hearts(20);
-}
-
-const song = document.getElementById("song");
-
-song.addEventListener("error", function() {
-  document.getElementById("songError").textContent =
-    "গান পাওয়া যাচ্ছে না। GitHub-এ love.mp3 ফাইলটি আপলোড আছে কি না দেখো।";
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
 });
 </script>
 
 </body>
 </html>
+```
