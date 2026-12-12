@@ -4,686 +4,593 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>A Special Gift for Hussnain Shah ❤️</title>
+<title>A Little Surprise ❤️</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --pink: #ff416c;
-  --light-pink: #ffb3c7;
-  --gold: #ffd89b;
-  --dark: #120009;
-  --card: rgba(76, 0, 28, 0.78);
+  --red: #ff3158;
+  --dark-red: #8e092c;
+  --pink: #ffb6c8;
+  --white: #fff5f7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background:
-    radial-gradient(ellipse at top, #700d32 0%, transparent 48%),
-    linear-gradient(145deg, #100006, #350016, #090005);
-  color: #fff2f6;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: 'Poppins', sans-serif;
+  color: var(--white);
+  text-align: center;
   min-height: 100vh;
   overflow-x: hidden;
-  transition: background 0.5s;
-}
-
-body.night {
   background:
-    radial-gradient(ellipse at top, #25194c, transparent 55%),
-    linear-gradient(145deg, #03030e, #10112c, #050008);
+    radial-gradient(circle at 15% 15%, #7c123c 0, transparent 35%),
+    radial-gradient(circle at 85% 65%, #63102e 0, transparent 35%),
+    linear-gradient(135deg, #17030d, #380517 50%, #17030d);
 }
 
-#stars, #fireworks {
+body::before {
+  content: "";
   position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
   pointer-events: none;
+  opacity: .13;
+  background-image: radial-gradient(#fff 1px, transparent 1px);
+  background-size: 35px 35px;
+  z-index: -1;
 }
 
-#stars { z-index: 0; }
-#fireworks { z-index: 10; }
-
-.container {
-  position: relative;
-  z-index: 2;
-  width: min(92%, 680px);
-  margin: auto;
-  padding: 35px 0 55px;
-  text-align: center;
+header {
+  padding: 55px 18px 25px;
 }
 
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 35px;
-}
-
-.logo {
-  color: var(--light-pink);
-  font-size: 14px;
-  letter-spacing: 2px;
-}
-
-.mode-button {
-  padding: 10px 13px;
-  margin: 0;
-  font-size: 13px;
-}
-
-.heart {
-  font-size: 65px;
-  color: var(--pink);
-  text-shadow: 0 0 25px var(--pink);
-  animation: heartbeat 1.2s infinite;
-}
-
-@keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  15% { transform: scale(1.18); }
-  30% { transform: scale(1); }
-  45% { transform: scale(1.12); }
+.eyebrow {
+  color: #ffc3d0;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 11px;
+  margin-bottom: 14px;
 }
 
 h1 {
-  font-size: clamp(32px, 8vw, 49px);
-  color: white;
-  text-shadow: 0 0 22px #ff386b;
-  margin: 15px 0;
-}
-
-h2 {
-  color: var(--light-pink);
-  font-size: 25px;
-  margin-bottom: 16px;
-}
-
-h3 {
-  color: var(--gold);
-  margin: 15px 0;
-}
-
-p {
-  line-height: 1.8;
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(48px, 10vw, 86px);
+  color: #ff6688;
+  text-shadow: 0 0 25px #ff315866;
+  font-weight: normal;
 }
 
 .subtitle {
-  color: #ffdce5;
-  margin: 15px auto 24px;
-  font-size: 16px;
+  margin: 12px auto;
+  max-width: 550px;
+  padding: 0 12px;
+  color: #ffe1e9;
+  font-size: 14px;
+  line-height: 1.9;
 }
 
-.name {
-  font-size: clamp(25px, 6vw, 36px);
-  letter-spacing: 2px;
-  color: var(--gold);
-  text-shadow: 0 0 18px #ff416c;
-  margin: 20px 0;
+.name-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: 1px solid #ff668877;
+  border-radius: 30px;
+  color: #ffd4df;
+  background: #ff315812;
+  font-size: 13px;
 }
 
-.card {
-  padding: 25px 18px;
-  margin: 23px 0;
-  border-radius: 23px;
-  border: 1px solid rgba(255, 155, 184, .6);
-  background: var(--card);
-  box-shadow: 0 0 30px rgba(255, 35, 95, .15);
+section {
+  width: min(900px, 92%);
+  margin: 25px auto;
+  padding: 27px 20px;
+  border: 1px solid #ff8da62e;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #ffffff0d, #ff31580a);
+  box-shadow: 0 15px 45px #00000020;
   backdrop-filter: blur(8px);
 }
 
+.section-title {
+  font-family: 'Great Vibes', cursive;
+  color: #ff8ca6;
+  font-size: 38px;
+  margin-bottom: 12px;
+  font-weight: normal;
+}
+
+p {
+  line-height: 1.9;
+  color: #ffe0e8;
+  font-size: 14px;
+}
+
 button {
-  border: 1px solid rgba(255,255,255,.2);
-  background: linear-gradient(135deg, #ff416c, #b4003b);
-  color: white;
-  border-radius: 30px;
-  padding: 14px 21px;
-  font-size: 15px;
-  font-weight: bold;
-  margin: 8px 4px;
+  font-family: 'Poppins', sans-serif;
+  border: none;
   cursor: pointer;
-  box-shadow: 0 0 18px rgba(255, 35, 95, .25);
-  transition: transform .2s, box-shadow .2s;
+  color: white;
+  padding: 12px 20px;
+  margin: 8px 5px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff3158, #c20e48);
+  box-shadow: 0 7px 22px #ff315833;
+  transition: transform .25s, box-shadow .25s;
 }
 
 button:hover {
-  transform: translateY(-2px) scale(1.03);
-  box-shadow: 0 0 25px #ff416c;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 28px #ff315855;
 }
 
 button:active {
-  transform: scale(.97);
+  transform: scale(.96);
 }
 
-.gold {
-  color: var(--gold);
+.outline-btn {
+  background: transparent;
+  border: 1px solid #ff7b99;
+  box-shadow: none;
 }
 
-.small {
-  color: #f5c9d5;
-  font-size: 14px;
-  margin: 12px 0;
+.gift {
+  width: 145px;
+  height: 125px;
+  position: relative;
+  margin: 30px auto 22px;
+  cursor: pointer;
+  animation: giftBounce 2s infinite ease-in-out;
 }
 
-.music-player {
+.gift-box {
+  position: absolute;
+  bottom: 0;
+  left: 8px;
+  width: 129px;
+  height: 87px;
+  background: linear-gradient(135deg, #ff5579, #bd093b);
+  border-radius: 5px 5px 12px 12px;
+  box-shadow: 0 10px 25px #ff315833;
+}
+
+.gift-box::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 100%;
+  background: #ffd0db;
+  left: 54px;
+}
+
+.gift-lid {
+  position: absolute;
+  width: 145px;
+  height: 25px;
+  bottom: 81px;
+  left: 0;
+  background: #ff7997;
+  border-radius: 6px;
+  z-index: 2;
+  transition: transform .6s;
+}
+
+.gift-bow {
+  position: absolute;
+  width: 35px;
+  height: 24px;
+  border: 7px solid #ffd0db;
+  border-radius: 50% 50% 0 50%;
+  left: 39px;
+  top: -19px;
+  transform: rotate(30deg);
+}
+
+.gift-bow.right {
+  left: 72px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-30deg);
+}
+
+.gift.open .gift-lid {
+  transform: translateY(-65px) rotate(-12deg);
+}
+
+@keyframes giftBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+#giftMessage {
+  display: none;
+  color: #ffb8ca;
+  font-size: 17px;
+  margin: 20px 0;
+  animation: fadeIn .8s ease;
+}
+
+.photo-frame {
+  width: min(300px, 90%);
+  margin: 25px auto;
+  padding: 9px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff3158, #ffd3df, #b80e43);
+  box-shadow: 0 0 35px #ff31582b;
+}
+
+.photo-frame img {
   width: 100%;
-  max-width: 390px;
-  margin: 18px auto;
+  display: block;
+  min-height: 180px;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #330817;
+}
+
+.photo-caption {
+  font-family: 'Great Vibes', cursive;
+  color: #ffafc2;
+  font-size: 29px;
+  margin-top: 15px;
+}
+
+.music-card {
+  width: min(460px, 100%);
+  margin: 22px auto;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #ff799944;
+  background: #ff31580c;
+}
+
+.music-icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+  animation: musicPulse 1.5s infinite;
 }
 
 audio {
   width: 100%;
+  margin-top: 15px;
+  height: 42px;
 }
 
-.gift {
-  font-size: 100px;
-  margin: 12px 0;
-  display: inline-block;
-  cursor: pointer;
-  filter: drop-shadow(0 0 18px #ff416c);
-  animation: giftFloat 2s ease-in-out infinite;
+@keyframes musicPulse {
+  50% { transform: scale(1.12); }
 }
 
-@keyframes giftFloat {
-  0%, 100% { transform: translateY(0) rotate(-3deg); }
-  50% { transform: translateY(-10px) rotate(3deg); }
+.love-meter {
+  max-width: 500px;
+  margin: 25px auto 15px;
 }
 
-.hidden {
-  display: none !important;
-}
-
-#mainSurprise {
-  animation: appear .9s ease;
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.photo {
+input[type="range"] {
   width: 100%;
-  max-width: 390px;
-  max-height: 480px;
-  object-fit: contain;
-  border-radius: 20px;
-  border: 2px solid #ff9eb8;
-  margin: 15px auto;
-  box-shadow: 0 0 28px rgba(255, 65, 108, .35);
-  background: rgba(0,0,0,.2);
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 18px;
-}
-
-.gallery img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 15px;
-  border: 1px solid #ff9eb8;
-  background: rgba(0,0,0,.3);
-}
-
-.love-message {
-  font-size: clamp(30px, 8vw, 43px);
-  color: #ff8da9;
-  text-shadow: 0 0 22px #ff174f;
+  accent-color: #ff3158;
   margin: 20px 0;
-  animation: heartbeat 1.3s infinite;
+  cursor: pointer;
+}
+
+#lovePercent {
+  font-size: 44px;
+  color: #ff7c9a;
+  font-weight: 700;
 }
 
 .letter {
-  display: none;
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 24px;
   text-align: left;
-  padding: 20px;
-  margin-top: 18px;
-  border: 1px dashed #ffb3c7;
+  background: #fff0f4;
+  color: #7d1235;
   border-radius: 15px;
-  background: rgba(255, 30, 80, .08);
-  color: #ffe1e9;
-  line-height: 2;
-  animation: appear .6s ease;
-}
-
-.meter {
-  height: 17px;
-  width: 100%;
-  background: #310015;
-  border: 1px solid #ff8da9;
-  border-radius: 30px;
-  margin: 20px 0;
-  overflow: hidden;
-}
-
-.meter-fill {
-  height: 100%;
-  width: 0%;
-  border-radius: 30px;
-  background: linear-gradient(90deg, #ff174f, #ff8da9, #ffd89b);
-  transition: width 1.5s ease;
-}
-
-#meterResult {
-  font-size: 24px;
-  color: var(--gold);
-  margin-top: 12px;
-}
-
-#photoError {
-  color: #ffd1dc;
   display: none;
-  line-height: 1.8;
+  line-height: 2;
+  animation: fadeIn .8s ease;
 }
 
-.footer {
-  margin-top: 30px;
-  font-size: 13px;
-  color: #dca5b4;
+.letter p {
+  color: #7d1235;
 }
 
-.float-heart {
+.letter-sign {
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  color: #c20e48;
+  margin-top: 15px;
+  text-align: right;
+}
+
+.big-love {
+  font-size: clamp(32px, 8vw, 60px);
+  color: #ff688b;
+  font-weight: 700;
+  text-shadow: 0 0 25px #ff315866;
+  margin: 20px 0;
+  animation: heartbeat 1.1s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.06); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.08); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
   position: fixed;
-  bottom: -40px;
-  z-index: 1;
+  bottom: -35px;
   pointer-events: none;
+  z-index: 20;
   animation: floatUp linear forwards;
+  opacity: .8;
 }
 
 @keyframes floatUp {
-  from { transform: translateY(0) rotate(0); opacity: 0; }
-  15% { opacity: .9; }
-  to { transform: translateY(-110vh) rotate(35deg); opacity: 0; }
+  from { transform: translateY(0) rotate(0); opacity: .9; }
+  to { transform: translateY(-115vh) rotate(35deg); opacity: 0; }
 }
 
-@media (max-width: 420px) {
-  .card { padding: 22px 13px; }
-  .gallery img { height: 165px; }
-  .gift { font-size: 80px; }
+footer {
+  padding: 30px 15px 45px;
+  color: #c9879a;
+  font-size: 12px;
+}
+
+footer span {
+  color: #ff7999;
+}
+
+#surpriseMessage {
+  min-height: 35px;
+  margin: 15px 0;
+  color: #ffb7c8;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  header { padding-top: 40px; }
+  section { padding: 23px 15px; }
+  .section-title { font-size: 33px; }
+  button { padding: 11px 16px; }
 }
 </style>
 </head>
 
 <body>
 
-<canvas id="stars"></canvas>
-<canvas id="fireworks"></canvas>
+<header>
+  <div class="eyebrow">A little surprise made with love</div>
+  <h1>Hey, Handsome! ❤️</h1>
+  <p class="subtitle">
+    Some people make the world more beautiful just by being in it.
+    This little corner of the internet is made especially for you. 💌
+  </p>
+  <div class="name-tag">🎁 This Gift Is For Hussnain Shah 💖</div>
+</header>
 
-<main class="container">
+<section id="giftSection">
+  <h2 class="section-title">Your Little Gift 🎁</h2>
+  <p>There's a little surprise waiting for you. Tap the gift box!</p>
 
-  <div class="topbar">
-    <div class="logo">♡ A LITTLE LOVE STORY ♡</div>
-    <button class="mode-button" onclick="toggleNight()">
-      🌙 Night Mode
-    </button>
+  <div class="gift" id="giftBox" onclick="openGift()">
+    <div class="gift-lid">
+      <div class="gift-bow"></div>
+      <div class="gift-bow right"></div>
+    </div>
+    <div class="gift-box"></div>
   </div>
 
-  <div class="heart">♥</div>
+  <button onclick="openGift()">Open Your Gift ❤️</button>
 
-  <h1>Hey Handsome ❤️</h1>
-
-  <div class="name">Hussnain Shah 💖</div>
-
-  <div class="card">
-    <h2>🎁 A Special Gift For You</h2>
-    <p class="subtitle">
-      This little website is made with love,<br>
-      especially for someone very special. 🌹
-    </p>
-
-    <div class="gold" style="font-size:21px;line-height:1.8">
-      ✨ This Gift Is For ✨<br>
-      <strong>Hussnain Shah 💋</strong>
-    </div>
-
-    <p class="small">There is a little surprise waiting for you...</p>
-
-    <div class="gift" onclick="openGift()" role="button"
-         tabindex="0" aria-label="Open the gift">🎁</div>
-
-    <p class="small">Tap the gift to open it! 💝</p>
-
-    <button onclick="openGift()">Open Your Gift 💌</button>
+  <div id="giftMessage">
+    Surprise! 🎉 You're someone special. Keep smiling! ❤️
   </div>
+</section>
 
-  <section class="card">
-    <h2>🎶 A Song Just For You</h2>
-    <p class="small">
-      Put on your headphones and enjoy the music. ❤️
-    </p>
+<section id="photoSection">
+  <h2 class="section-title">A Special Memory 📸</h2>
+  <p>A little picture, a little smile, and a whole lot of love.</p>
 
-    <div class="music-player">
-      <audio id="music" controls loop preload="metadata">
-        <source src="love.mp3" type="audio/mpeg">
-        Your browser does not support audio.
-      </audio>
-    </div>
-    <p class="small">Made sweeter with a little music 🎵</p>
-  </section>
-
-  <section class="card">
-    <h2>💗 How Much Love Is Here?</h2>
-    <p class="small">Tap the heart and discover your love score!</p>
-
-    <button onclick="showLoveMeter()">💓 Check Love Meter</button>
-
-    <div class="meter">
-      <div class="meter-fill" id="meterFill"></div>
-    </div>
-
-    <div id="meterResult"></div>
-  </section>
-
-  <section class="card">
-    <h2>💌 A Secret Love Letter</h2>
-    <p class="small">There is something I want to tell you...</p>
-
-    <button onclick="toggleLetter()">Open Secret Letter 💌</button>
-
-    <div class="letter" id="letter">
-      <h3>Dear Hussnain Shah, ❤️</h3>
-      <p>
-        Some people make ordinary moments feel special.
-        This little gift is my way of sending a little happiness
-        your way. 🌹
-      </p>
-      <p>
-        I hope this brings a smile to your face and reminds you
-        that you deserve kindness, happiness, and beautiful moments.
-        💖
-      </p>
-      <p>
-        No matter how simple this gift may be, it was made
-        especially for you. Keep smiling, handsome! 🫶
-      </p>
-      <p style="text-align:right;color:#ffd89b">
-        With love, always ❤️
-      </p>
-    </div>
-  </section>
-
-  <section class="card hidden" id="mainSurprise">
-    <div class="heart">💖</div>
-    <h2>Your Special Surprise!</h2>
-
-    <p class="subtitle">
-      This moment is all about you, Hussnain. 🥹
-    </p>
-
+  <div class="photo-frame">
     <img
       src="love.jpg"
-      alt="A special photo for Hussnain Shah"
-      class="photo"
+      alt="A special photo"
       id="mainPhoto"
+      onerror="this.onerror=null;this.style.display='none';document.getElementById('photoError').style.display='block';"
     >
+  </div>
 
-    <p id="photoError">
-      📸 Photo not showing? Make sure the file is named
-      <strong>love.jpg</strong> and is uploaded beside index.html.
+  <p id="photoError" style="display:none;color:#ffb6c8;">
+    Photo not showing? Make sure <b>love.jpg</b> is uploaded beside index.html.
+  </p>
+
+  <div class="photo-caption">A little moment, a lovely memory ❤️</div>
+</section>
+
+<section id="musicSection">
+  <h2 class="section-title">Our Little Soundtrack 🎶</h2>
+  <p>Press play and enjoy your special song. 💗</p>
+
+  <div class="music-card">
+    <div class="music-icon">🎧</div>
+    <h3 style="color:#ffc4d2;">A Song Just For You</h3>
+    <p style="margin-top:8px;">Made sweeter with a little music.</p>
+
+    <audio id="music" controls loop preload="metadata">
+      <source src="love.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+
+    <p style="font-size:11px;margin-top:10px;">
+      If the song doesn't play, check that love.mp3 is uploaded beside index.html.
     </p>
+  </div>
+</section>
 
-    <div class="love-message">I LOVE YOU ❤️‍🔥</div>
+<section id="loveMeterSection">
+  <h2 class="section-title">How Special Are You? 💘</h2>
+  <p>Move the slider and discover your love level!</p>
 
-    <h2>HUSNNAIN SHAH 💋</h2>
+  <div class="love-meter">
+    <div id="lovePercent">100%</div>
+    <input
+      type="range"
+      min="0"
+      max="100"
+      value="100"
+      id="loveSlider"
+      oninput="updateLove()"
+    >
+    <p id="loveText">100% special, 100% unforgettable! 💖</p>
+  </div>
+</section>
 
-    <p class="subtitle">
-      You are the star of this little love story. 🌹<br>
-      Sending you smiles, hugs, kisses and lots of love! 💖
+<section id="letterSection">
+  <h2 class="section-title">A Secret Letter 💌</h2>
+  <p>There's something sweet hidden here. Open it when you're ready.</p>
+
+  <button onclick="toggleLetter()">Open My Secret Letter 💌</button>
+
+  <div class="letter" id="secretLetter">
+    <p>Dear Hussnain Shah, ❤️</p>
+    <p>
+      This little website may be made of code, but every click comes
+      with a little happiness. You deserve smiles on ordinary days,
+      beautiful memories, and all the good things life has to offer.
     </p>
-
-    <button onclick="celebrate()">🎆 More Love!</button>
-    <button onclick="showGallery()">📸 Our Photo Gallery</button>
-  </section>
-
-  <section class="card hidden" id="gallerySection">
-    <h2>📸 Little Moments, Big Feelings</h2>
-    <p class="small">A little gallery made with love. ❤️</p>
-
-    <div class="gallery">
-      <img src="love.jpg" alt="Special memory"
-           onerror="this.style.display='none'">
-      <img src="photo2.jpg" alt="Another special memory"
-           onerror="this.style.display='none'">
-      <img src="photo3.jpg" alt="A lovely memory"
-           onerror="this.style.display='none'">
-      <img src="photo4.jpg" alt="Another lovely memory"
-           onerror="this.style.display='none'">
-    </div>
-
-    <p class="small">
-      Add your own photos to make this gallery yours. 💕
+    <p>
+      Whenever life gets busy, remember to take a breath, smile,
+      and never forget how special you are. ✨
     </p>
-  </section>
-
-  <section class="card">
-    <h2>🎇 Send Some Extra Love</h2>
-    <p class="small">
-      One click, a little magic, and a whole lot of hearts!
+    <p>
+      Here's a tiny reminder just for you:
+      the world is a little brighter with you in it. 💗
     </p>
-    <button onclick="celebrate()">❤️‍🔥 Make It Rain Hearts</button>
-  </section>
+    <div class="letter-sign">Made with love ❤️</div>
+  </div>
+</section>
 
-  <footer class="footer">
-    Made with ❤️ and a little magic<br>
-    Especially for Hussnain Shah 💖
-  </footer>
+<section id="surpriseSection">
+  <h2 class="section-title">One Last Surprise! 💋</h2>
+  <p>There's one thing I really want you to see...</p>
 
-</main>
+  <button onclick="showLove()">Click Here, Handsome ❤️</button>
+
+  <div id="surpriseMessage"></div>
+  <div id="bigLove" class="big-love" style="display:none;">
+    I LOVE YOU ❤️‍🔥
+  </div>
+
+  <button class="outline-btn" onclick="celebrate()">Make It Rain Hearts 💕</button>
+</section>
+
+<footer>
+  Made with <span>♥</span>, a little code, and lots of happiness.
+  <br>
+  A tiny website. A sweet memory. ✨
+</footer>
 
 <script>
+const giftBox = document.getElementById("giftBox");
+const giftMessage = document.getElementById("giftMessage");
+const letter = document.getElementById("secretLetter");
+const music = document.getElementById("music");
+
 function openGift() {
-  const surprise = document.getElementById("mainSurprise");
-
-  surprise.classList.remove("hidden");
-
-  const photo = document.getElementById("mainPhoto");
-  const photoError = document.getElementById("photoError");
-
-  if (photo.complete && photo.naturalWidth === 0) {
-    photo.style.display = "none";
-    photoError.style.display = "block";
-  }
-
-  const music = document.getElementById("music");
-  if (music.paused) {
-    music.play().catch(() => {});
-  }
-
+  giftBox.classList.add("open");
+  giftMessage.style.display = "block";
   celebrate();
-
-  surprise.scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-  });
 }
 
 function toggleLetter() {
-  const letter = document.getElementById("letter");
-  const isHidden = getComputedStyle(letter).display === "none";
-
-  letter.style.display = isHidden ? "block" : "none";
-
-  if (isHidden) {
-    letter.scrollIntoView({
-      behavior: "smooth",
-      block: "center"
-    });
+  if (letter.style.display === "block") {
+    letter.style.display = "none";
+  } else {
+    letter.style.display = "block";
+    letter.scrollIntoView({ behavior: "smooth", block: "center" });
+    createHearts(12);
   }
 }
 
-function showLoveMeter() {
-  const fill = document.getElementById("meterFill");
-  const result = document.getElementById("meterResult");
+function updateLove() {
+  const slider = document.getElementById("loveSlider");
+  const percent = Number(slider.value);
 
-  fill.style.width = "0%";
-  result.textContent = "Calculating love... 💗";
+  document.getElementById("lovePercent").textContent = percent + "%";
 
-  setTimeout(() => {
-    fill.style.width = "100%";
-    result.innerHTML = "100% LOVE ❤️‍🔥<br>Infinite Love For Hussnain!";
-    celebrate();
-  }, 300);
+  let message = "";
+
+  if (percent < 25) {
+    message = "A little love is growing! 💗";
+  } else if (percent < 50) {
+    message = "You're pretty special! 💕";
+  } else if (percent < 75) {
+    message = "Sending you lots of love! 💖";
+  } else if (percent < 100) {
+    message = "Almost infinite love! ❤️‍🔥";
+  } else {
+    message = "100% special, 100% unforgettable! 💖";
+  }
+
+  document.getElementById("loveText").textContent = message;
 }
 
-function showGallery() {
-  const gallery = document.getElementById("gallerySection");
-  gallery.classList.remove("hidden");
+function showLove() {
+  document.getElementById("surpriseMessage").textContent =
+    "Hussnain Shah, this little surprise is for you! 💖";
 
-  gallery.scrollIntoView({
+  document.getElementById("bigLove").style.display = "block";
+
+  celebrate();
+
+  document.getElementById("bigLove").scrollIntoView({
     behavior: "smooth",
-    block: "start"
+    block: "center"
   });
 }
 
-function toggleNight() {
-  document.body.classList.toggle("night");
+function createHearts(amount = 18) {
+  const symbols = ["❤️", "💖", "💕", "💗", "💘", "💋", "✨"];
 
-  const button = document.querySelector(".mode-button");
-  button.textContent = document.body.classList.contains("night")
-    ? "❤️ Red Mode"
-    : "🌙 Night Mode";
-}
+  for (let i = 0; i < amount; i++) {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "float-heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (16 + Math.random() * 22) + "px";
+    heart.style.animationDuration = (3 + Math.random() * 4) + "s";
 
-  const symbols = ["❤️", "💖", "💕", "💗", "💋", "🌹"];
-  heart.textContent = symbols[
-    Math.floor(Math.random() * symbols.length)
-  ];
+    document.body.appendChild(heart);
 
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (18 + Math.random() * 25) + "px";
-  heart.style.animationDuration = (5 + Math.random() * 4) + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 9500);
-}
-
-setInterval(createHeart, 800);
-
-// Starry background
-const starCanvas = document.getElementById("stars");
-const starCtx = starCanvas.getContext("2d");
-let stars = [];
-
-function resizeStars() {
-  const ratio = Math.min(window.devicePixelRatio || 1, 2);
-
-  starCanvas.width = window.innerWidth * ratio;
-  starCanvas.height = window.innerHeight * ratio;
-  starCanvas.style.width = window.innerWidth + "px";
-  starCanvas.style.height = window.innerHeight + "px";
-
-  starCtx.setTransform(ratio, 0, 0, ratio, 0, 0);
-
-  stars = Array.from({ length: 75 }, () => ({
-    x: Math.random() * window.innerWidth,
-    y: Math.random() * window.innerHeight,
-    radius: Math.random() * 1.8 + 0.3,
-    alpha: Math.random()
-  }));
-}
-
-function drawStars() {
-  starCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-
-  for (const star of stars) {
-    star.alpha += (Math.random() - 0.5) * 0.08;
-    star.alpha = Math.max(0.15, Math.min(1, star.alpha));
-
-    starCtx.beginPath();
-    starCtx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
-    starCtx.fillStyle = `rgba(255,220,235,${star.alpha})`;
-    starCtx.fill();
+    setTimeout(() => heart.remove(), 7500);
   }
-
-  requestAnimationFrame(drawStars);
 }
-
-window.addEventListener("resize", resizeStars);
-resizeStars();
-drawStars();
-
-// Fireworks
-const fireCanvas = document.getElementById("fireworks");
-const fireCtx = fireCanvas.getContext("2d");
-let particles = [];
-
-function resizeFireworks() {
-  const ratio = Math.min(window.devicePixelRatio || 1, 2);
-
-  fireCanvas.width = window.innerWidth * ratio;
-  fireCanvas.height = window.innerHeight * ratio;
-  fireCanvas.style.width = window.innerWidth + "px";
-  fireCanvas.style.height = window.innerHeight + "px";
-
-  fireCtx.setTransform(ratio, 0, 0, ratio, 0, 0);
-}
-
-window.addEventListener("resize", resizeFireworks);
-resizeFireworks();
 
 function celebrate() {
-  const colors = ["#ff416c", "#ffd89b", "#ffffff", "#ff8fab"];
-
-  for (let burst = 0; burst < 4; burst++) {
-    const x = Math.random() * window.innerWidth;
-    const y = Math.random() * window.innerHeight * 0.55;
-
-    for (let i = 0; i < 35; i++) {
-      const angle = Math.PI * 2 * i / 35;
-      const speed = 1.2 + Math.random() * 4;
-
-      particles.push({
-        x,
-        y,
-        vx: Math.cos(angle) * speed,
-        vy: Math.sin(angle) * speed,
-        life: 65,
-        color: colors[Math.floor(Math.random() * colors.length)]
-      });
-    }
-  }
+  createHearts(30);
 }
 
-function animateFireworks() {
-  fireCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-
-  particles = particles.filter(p => p.life > 0);
-
-  for (const p of particles) {
-    p.x += p.vx;
-    p.y += p.vy;
-    p.vy += 0.025;
-    p.life--;
-
-    fireCtx.globalAlpha = Math.min(1, p.life / 20);
-    fireCtx.fillStyle = p.color;
-    fireCtx.beginPath();
-    fireCtx.arc(p.x, p.y, 2.3, 0, Math.PI * 2);
-    fireCtx.fill();
-  }
-
-  fireCtx.globalAlpha = 1;
-  requestAnimationFrame(animateFireworks);
-}
-
-animateFireworks();
+setInterval(() => createHearts(2), 1800);
 </script>
 
 </body>
