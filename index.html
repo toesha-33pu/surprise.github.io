@@ -1,187 +1,255 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Hussnain Shah ❤️</title>
-
+<title>A Little Surprise For You ❤️</title>
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:'Segoe UI',Arial,sans-serif;
-  color:white;
-  text-align:center;
-  background:linear-gradient(145deg,#17030c,#501027,#a51e50);
-  min-height:100vh;
-  overflow-x:hidden;
-  transition:background .5s;
-}
-body.night{
-  background:linear-gradient(145deg,#030311,#17112e,#35152f);
-}
-header{padding:50px 18px 35px}
-h1{
-  color:#ffc0d8;
-  font-size:clamp(32px,7vw,54px);
-  text-shadow:0 0 25px #ff438b;
-}
-h2{color:#ffbfd8}
+body{margin:0;min-height:100vh;text-align:center;color:white;font-family:Georgia,serif;background:linear-gradient(135deg,#21001d,#72164c,#d34e88);overflow-x:hidden;transition:.5s}
+body.night{background:linear-gradient(135deg,#050014,#17102e,#451642)}
+header{padding:45px 14px 20px}
+h1{font-size:clamp(34px,7vw,54px);color:#ffd9e9;text-shadow:0 0 20px #ff77b7}
+h2{color:#ffc2dd}
 p{line-height:1.8}
-.subtitle{color:#ffe0eb}
-section{
-  width:min(92%,680px);
-  margin:25px auto;
-  padding:28px 20px;
-  border:1px solid #ffffff30;
-  border-radius:25px;
-  background:#ffffff0d;
-  box-shadow:0 10px 35px #0003;
-  backdrop-filter:blur(8px);
-}
-button,.photo-label{
-  display:inline-block;
-  border:0;
-  border-radius:30px;
-  padding:13px 22px;
-  margin:7px;
-  background:linear-gradient(90deg,#ff347d,#ff76a5);
-  color:white;
-  font-size:15px;
-  font-weight:bold;
-  cursor:pointer;
-  box-shadow:0 5px 18px #ff347d35;
-  transition:.25s;
-}
-button:hover,.photo-label:hover{
-  transform:translateY(-3px) scale(1.03);
-}
-.gift{
-  font-size:95px;
-  cursor:pointer;
-  animation:bounce 1.3s infinite;
-}
-@keyframes bounce{50%{transform:translateY(-12px)}}
+section{width:92%;max-width:650px;margin:22px auto;padding:24px 15px;border-radius:24px;background:#ffffff12;border:1px solid #ffffff35;box-shadow:0 8px 25px #0002;backdrop-filter:blur(8px)}
+button,.pick{display:inline-block;background:linear-gradient(45deg,#ff3d91,#ff8cba);color:white;border:0;border-radius:30px;padding:13px 20px;margin:7px;cursor:pointer;font-size:15px;transition:.2s}
+button:hover,.pick:hover{transform:scale(1.05)}
 .hidden{display:none!important}
-.message{
-  padding:18px;
-  margin-top:18px;
-  border-radius:18px;
-  background:#ff397b20;
-  border:1px solid #ffabc944;
-  animation:fade .5s ease;
-}
-@keyframes fade{
-  from{opacity:0;transform:translateY(12px)}
-  to{opacity:1;transform:translateY(0)}
-}
-.photo{
-  width:100%;
-  max-width:320px;
-  max-height:420px;
-  object-fit:contain;
-  border:3px solid #ffb6d0;
-  border-radius:22px;
-  box-shadow:0 0 25px #ff397b40;
-  margin:12px auto;
-  display:block;
-}
-.photo-label{display:inline-block}
-input[type=range]{
-  width:85%;
-  accent-color:#ff397b;
-}
+#mainMessage{font-size:22px;color:#ffe0ed}
+#gift{font-size:85px;cursor:pointer}
+#photo{max-width:100%;max-height:380px;border-radius:18px;margin-top:18px}
 input[type=file]{display:none}
-.heart{
-  position:fixed;
-  bottom:-40px;
-  z-index:50;
-  pointer-events:none;
-  animation:rise 4s linear forwards;
-}
-@keyframes rise{
-  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
-#fireworks{
-  position:fixed;
-  inset:0;
-  width:100%;
-  height:100%;
-  pointer-events:none;
-  z-index:40;
-}
-.badge{
-  display:inline-block;
-  padding:8px 14px;
-  border:1px solid #ffabc9;
-  border-radius:25px;
-  color:#ffd8e7;
-}
-footer{padding:35px 15px;color:#ffc4d9}
-.small{font-size:13px;color:#ffd9e7}
-.song-card{
-  border:1px solid #ffabc955;
-  background:#ff397b15;
-  border-radius:22px;
-  padding:20px 12px;
-  margin-top:18px;
-}
+.letter{white-space:pre-line;line-height:2;color:#ffe1ed;font-size:18px}
+#meter{height:18px;background:#ffffff35;border-radius:20px;overflow:hidden;margin:20px}
+#fill{height:100%;width:0;background:#ff76b5;transition:1.5s}
+.float{position:fixed;bottom:-50px;pointer-events:none;animation:up 7s linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+footer{padding:30px;color:#ffd8e9}
 </style>
 </head>
-
 <body>
-<canvas id="fireworks"></canvas>
 
 <header>
-  <div style="font-size:38px">💌 💗 🎀 💗 💌</div>
-  <p class="badge">A LITTLE WORLD MADE JUST FOR YOU</p>
-  <h1>Hussnain Shah ❤️</h1>
-  <p class="subtitle">This little surprise is made especially for you. 🥹💖</p>
-  <p>Every heart here has a little message for you. 💕</p>
-  <button onclick="startSurprise()">OPEN YOUR SURPRISE 💝</button>
+<div style="font-size:40px">💗 🦋 💗</div>
+<h1>A Little Surprise<br>For You ❤️</h1>
+<p>A tiny world of love, made just for you. 🫶</p>
+<button onclick="start()">✨ Open Your Surprise</button>
+<button onclick="document.body.classList.toggle('night')">🌙 Night Mode</button>
 </header>
 
 <section>
-  <h2>🎁 A Little Gift For You</h2>
-  <p>Tap the gift box, Hussnain! What's inside? 👀</p>
-  <div class="gift" onclick="openGift()">🎁</div>
-
-  <div id="giftMessage" class="message hidden">
-    <h2>Surprise, Hussnain Shah! 💖</h2>
-    <p>You deserve a little extra happiness today. 🌸</p>
-    <p>And now, here's something from the heart... 💌</p>
-    <button onclick="showLove()">DISCOVER MY SECRET ❤️</button>
-  </div>
+<h2>💌 A Message For You</h2>
+<p id="mainMessage">Hey you! There's something special waiting for you. Tap below to discover it. 💕</p>
+<button onclick="message()">💖 Open My Message</button>
+<button onclick="speak('You are so special to me. You make my world more beautiful every day.')">🔊 Hear My Message</button>
 </section>
 
 <section>
-  <h2>📸 A Special Memory</h2>
-  <p>Choose a favorite photo from your device. 💗</p>
-
-  <label for="photoPicker" class="photo-label">
-    📸 SELECT YOUR FAVORITE PHOTO
-  </label>
-  <input id="photoPicker" type="file" accept="image/*"
-         onchange="previewPhoto(event)">
-
-  <img id="photoPreview" class="photo hidden" alt="Your selected photo">
-  <p id="photoMessage" class="small">Your selected photo will appear here. 💕</p>
+<h2>🎁 A Little Gift</h2>
+<p>Tap the gift to see what's inside!</p>
+<div id="gift" onclick="openGift()">🎁</div>
+<p id="giftText" class="hidden">Surprise! 🎀 Sending you a thousand hugs, a million kisses and all my love. ❤️😘</p>
 </section>
 
 <section>
-  <h2>🎵 Our Little Music Corner</h2>
-  <p>A song to make this surprise even more special. 💗</p>
-
-  <div class="song-card">
-    <div style="font-size:54px">🎶 💖 🎧</div>
-    <h2>Saiyaara ❤️</h2>
-    <p>Our little love melody ✨</p>
-    <button onclick="openSong()">🎧 LISTEN TO SAIYAARA</button>
-  </div>
-  <p class="small">Tap above to find the song on YouTube.</p>
+<h2>💋 Tap Me!</h2>
+<p>Ready for three magical words?</p>
+<button onclick="love()">❤️ TAP ME ❤️</button>
+<p id="loveText" class="hidden" style="font-size:32px;color:#ffd3e6">I LOVE YOU ❤️💋</p>
+<button onclick="speak('I love you so much! You make my world more beautiful.')">🔊 Say It</button>
 </section>
 
 <section>
-  <h2>❤️ Three Little Words</
+<h2>💌 Secret Love Letter</h2>
+<p>Something from the heart, just for you. 🤫</p>
+<button onclick="toggleLetter()">🔐 Open / Close My Letter</button>
+<div id="letter" class="hidden letter">My dearest, ❤️
+
+You are a beautiful part of my world. Your smile can make an ordinary day feel special, and your presence makes little moments unforgettable. 🥹💗
+
+No matter how far apart people may be, a sincere feeling can always find its way into someone's heart.
+
+This little surprise is a reminder that you are appreciated, cared for, and special. 🫶
+
+Sending you a big hug and lots of love. 💋❤️</div>
+<button onclick="readLetter()">🔊 Read My Letter</button>
+</section>
+
+<section>
+<h2>🎵 Saiyaara</h2>
+<p>A song for this little moment. 🎧❤️</p>
+<div style="font-size:55px">🎶 💗 🎶</div>
+<p><strong>Saiyaara — Our Music Moment</strong></p>
+<button onclick="window.open('https://www.youtube.com/results?search_query=Saiyaara+song','_blank')">▶ Play Saiyaara</button>
+<p style="font-size:13px">Opens Saiyaara on YouTube.</p>
+</section>
+
+<section>
+<h2>📸 Choose Your Picture</h2>
+<p>Select any picture from your phone or computer. It will appear below. 💕</p>
+<label class="pick" for="picture">🖼️ Select Picture</label>
+<input type="file" id="picture" accept="image/*" onchange="showPicture(event)">
+<div><img id="photo" class="hidden" alt="Your selected picture"></div>
+<p id="photoText"></p>
+</section>
+
+<section>
+<h2>💖 Love Meter</h2>
+<p>How much love is in this little world?</p>
+<button onclick="meter()">Calculate Love 💘</button>
+<div id="meter"><div id="fill"></div></div>
+<p id="meterText">0% ❤️</p>
+</section>
+
+<section>
+<h2>✨ Make A Wish</h2>
+<p>Think of something beautiful and tap below. 🌠</p>
+<button onclick="wish()">🌟 Make A Wish</button>
+<p id="wishText"></p>
+</section>
+
+<section>
+<h2>🎆 Spread Some Love</h2>
+<p>Ready for a little magic?</p>
+<button onclick="hearts()">💗 Heart Shower</button>
+<button onclick="fireworks()">✨ Magical Sparkles</button>
+</section>
+
+<section>
+<h2>💝 One Last Surprise</h2>
+<button onclick="last()">Open The Final Surprise 💖</button>
+<p id="lastText" class="hidden" style="font-size:25px;color:#ffd6e8">You're special in your own beautiful way. ❤️<br>Never forget that you deserve kindness, happiness and love. 🫶💋</p>
+</section>
+
+<footer>Made with love, just for you. ❤️🦋</footer>
+
+<script>
+function start(){
+ document.getElementById('mainMessage').innerText=
+ "Surprise! 💖 This little website is filled with sweet messages, music and love. Explore every button!";
+ hearts();fireworks();
+}
+function message(){
+ document.getElementById('mainMessage').innerText=
+ "You make ordinary moments feel special. Never forget how amazing you are! ❤️🫶";
+ hearts();
+}
+let giftOpen=false;
+function openGift(){
+ giftOpen=!giftOpen;
+ document.getElementById('gift').innerText=giftOpen?"💝":"🎁";
+ document.getElementById('giftText').classList.toggle('hidden',!giftOpen);
+ if(giftOpen)fireworks();
+}
+function love(){
+ document.getElementById('loveText').classList.remove('hidden');
+ speak("I love you so much!");
+ hearts();
+}
+function toggleLetter(){
+ document.getElementById('letter').classList.toggle('hidden');
+}
+function speak(text){
+ if(!('speechSynthesis' in window)){
+  alert('Voice is not supported in this browser.');
+  return;
+ }
+ const synth=window.speechSynthesis;
+ synth.cancel();
+
+ function speakWithVoice(){
+  const voices=synth.getVoices();
+  const english=voices.filter(v=>/^en(-|_)/i.test(v.lang));
+  const female=english.find(v=>/samantha|zira|aria|jenny|susan|karen|victoria|female/i.test(v.name))
+      || english.find(v=>/google.*uk.*english female|microsoft.*zira/i.test(v.name))
+      || english[0];
+
+  const utterance=new SpeechSynthesisUtterance(text);
+  utterance.lang=female?female.lang:'en-US';
+  if(female)utterance.voice=female;
+  utterance.rate=0.88;
+  utterance.pitch=1.35;
+  utterance.volume=1;
+  synth.speak(utterance);
+ }
+ if(synth.getVoices().length) speakWithVoice();
+ else{
+  synth.onvoiceschanged=function(){
+   synth.onvoiceschanged=null;
+   speakWithVoice();
+  };
+  synth.getVoices();
+  setTimeout(()=>{if(!synth.speaking)speakWithVoice()},800);
+ }
+}
+function readLetter(){
+ const el=document.getElementById('letter');
+ el.classList.remove('hidden');
+ speak(el.innerText);
+}
+function showPicture(e){
+ const file=e.target.files[0];
+ if(!file)return;
+ if(!file.type.startsWith('image/')){
+  alert('Please select an image file.');
+  return;
+ }
+ const img=document.getElementById('photo');
+ if(img.dataset.url)URL.revokeObjectURL(img.dataset.url);
+ img.dataset.url=URL.createObjectURL(file);
+ img.src=img.dataset.url;
+ img.classList.remove('hidden');
+ document.getElementById('photoText').innerText="Your selected picture is here! ❤️";
+}
+function meter(){
+ document.getElementById('fill').style.width='100%';
+ document.getElementById('meterText').innerText='∞% — Endless Love ❤️';
+}
+function wish(){
+ document.getElementById('wishText').innerText=
+ "May your days be filled with happiness, peace, beautiful memories and lots of love. ✨❤️";
+ fireworks();
+}
+function last(){
+ document.getElementById('lastText').classList.remove('hidden');
+ hearts();fireworks();
+}
+function hearts(){
+ const symbols=['❤️','💗','💕','💖','💘','🦋'];
+ for(let i=0;i<28;i++){
+  const el=document.createElement('span');
+  el.className='float';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(18+Math.random()*25)+'px';
+  el.style.animationDuration=(4+Math.random()*5)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),9500);
+ }
+}
+function fireworks(){
+ const symbols=['✨','💖','⭐','🎉','💫'];
+ for(let i=0;i<35;i++){
+  const el=document.createElement('span');
+  el.className='float';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(20+Math.random()*22)+'px';
+  el.style.animationDuration=(3+Math.random()*4)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),8000);
+ }
+}
+setInterval(()=>{
+ const el=document.createElement('span');
+ el.className='float';el.textContent='💗';
+ el.style.left=Math.random()*100+'vw';
+ el.style.fontSize='20px';el.style.animationDuration='7s';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),7500);
+},1200);
+</script>
+</body>
+</html>
