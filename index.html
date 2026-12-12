@@ -3,437 +3,142 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Special Surprise ❤️</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Hussnain Shah ❤️</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
-
-*{box-sizing:border-box;margin:0;padding:0}
-
-body{
-  font-family:'Poppins',sans-serif;
-  color:#fff1f5;
-  text-align:center;
-  min-height:100vh;
-  overflow-x:hidden;
-  background:radial-gradient(circle at top,#69122f,transparent 45%),
-             linear-gradient(135deg,#16030b,#390719,#17030c);
-}
-
-header{padding:55px 15px 25px}
-
-h1{
-  font-family:'Great Vibes',cursive;
-  font-size:clamp(48px,10vw,82px);
-  color:#ff789c;
-  font-weight:normal;
-  text-shadow:0 0 25px #ff315866;
-}
-
-.subtitle{
-  max-width:560px;
-  margin:15px auto;
-  line-height:1.9;
-  font-size:14px;
-  color:#ffdce6;
-}
-
-.tag{
-  display:inline-block;
-  border:1px solid #ff799955;
-  padding:10px 18px;
-  border-radius:30px;
-  margin-top:10px;
-  color:#ffc6d6;
-  font-size:13px;
-}
-
-section{
-  width:92%;
-  max-width:850px;
-  margin:25px auto;
-  padding:28px 18px;
-  border:1px solid #ff8da62e;
-  border-radius:23px;
-  background:#ffffff09;
-  box-shadow:0 12px 40px #0002;
-}
-
-h2{
-  font-family:'Great Vibes',cursive;
-  font-size:38px;
-  color:#ff8ba8;
-  font-weight:normal;
-  margin-bottom:12px;
-}
-
+*{box-sizing:border-box}
+body{margin:0;text-align:center;color:#fff0f5;font-family:Poppins,sans-serif;background:radial-gradient(circle at top,#70112f,transparent 45%),linear-gradient(135deg,#17030b,#40071c,#17030b);min-height:100vh}
+header{padding:50px 15px 25px}
+h1{font:normal clamp(48px,10vw,80px) 'Great Vibes',cursive;color:#ff789c}
+h2{font:normal 38px 'Great Vibes',cursive;color:#ff9bb5;margin-top:0}
 p{font-size:14px;line-height:1.9;color:#ffe0e9}
-
-button{
-  border:0;
-  border-radius:30px;
-  padding:12px 21px;
-  margin:10px 5px;
-  font-family:inherit;
-  font-size:13px;
-  font-weight:600;
-  color:white;
-  cursor:pointer;
-  background:linear-gradient(135deg,#ff4773,#b80b42);
-  box-shadow:0 6px 20px #ff315833;
-  transition:.25s;
-}
-
-button:hover{transform:translateY(-3px)}
-
-.gift{
-  width:140px;
-  height:120px;
-  position:relative;
-  margin:35px auto 25px;
-  cursor:pointer;
-  animation:bounce 1.8s infinite;
-}
-
-.box{
-  position:absolute;
-  bottom:0;
-  left:8px;
-  width:124px;
-  height:83px;
-  border-radius:5px 5px 12px 12px;
-  background:linear-gradient(135deg,#ff678c,#c10b42);
-}
-
-.box:before{
-  content:"";
-  position:absolute;
-  left:52px;
-  width:20px;
-  height:100%;
-  background:#ffd4df;
-}
-
-.lid{
-  position:absolute;
-  bottom:78px;
-  left:0;
-  z-index:2;
-  width:140px;
-  height:24px;
-  border-radius:5px;
-  background:#ff8eaa;
-  transition:.5s;
-}
-
-.gift.open .lid{transform:translateY(-55px) rotate(-10deg)}
-
-.bow{
-  position:absolute;
-  top:-18px;
-  left:37px;
-  width:34px;
-  height:24px;
-  border:7px solid #ffd4df;
-  border-radius:50%;
-}
-
-.bow.right{left:69px}
-
-@keyframes bounce{
-  0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-7px)}
-}
-
-#giftMessage,#bigLove{display:none;margin:20px auto;color:#ff9fba}
-
-.photo{
-  display:block;
-  width:100%;
-  max-width:320px;
-  max-height:450px;
-  object-fit:contain;
-  margin:22px auto;
-  border:5px solid #ff9ab5;
-  border-radius:18px;
-  box-shadow:0 0 30px #ff315833;
-}
-
-.music-card{
-  max-width:480px;
-  margin:22px auto;
-  padding:20px;
-  border-radius:18px;
-  background:#ff31580c;
-  border:1px solid #ff799944;
-}
-
-audio{display:block;width:100%;margin:18px auto 5px}
-
-.love-number{
-  color:#ff789c;
-  font-size:44px;
-  font-weight:700;
-}
-
-input[type=range]{
-  width:100%;
-  max-width:450px;
-  accent-color:#ff4773;
-  margin:20px 0;
-}
-
-.letter{
-  display:none;
-  max-width:600px;
-  margin:20px auto;
-  padding:24px;
-  background:#fff0f4;
-  color:#86163d;
-  text-align:left;
-  border-radius:15px;
-  line-height:2;
-}
-
-.letter p{color:#86163d;margin-bottom:10px}
-
-.signature{
-  text-align:right;
-  font-family:'Great Vibes',cursive;
-  font-size:30px;
-  color:#bd1248;
-}
-
-#bigLove{
-  font-size:clamp(32px,8vw,58px);
-  font-weight:700;
-  animation:heartbeat 1s infinite;
-  text-shadow:0 0 22px #ff315855;
-}
-
-@keyframes heartbeat{
-  0%,100%{transform:scale(1)}
-  50%{transform:scale(1.08)}
-}
-
-.heart{
-  position:fixed;
-  bottom:-40px;
-  pointer-events:none;
-  z-index:10;
-  animation:floatUp 4s linear forwards;
-}
-
-@keyframes floatUp{
-  to{transform:translateY(-110vh) rotate(35deg);opacity:0}
-}
-
-footer{padding:30px 12px 40px;color:#c9879a;font-size:12px}
-footer span{color:#ff789c}
-
-@media(max-width:500px){
-  header{padding-top:40px}
-  section{padding:24px 14px}
-  h2{font-size:34px}
-}
+.tag{display:inline-block;padding:10px 18px;border:1px solid #ff8ca655;border-radius:30px;color:#ffc5d4}
+section{width:92%;max-width:800px;margin:25px auto;padding:28px 17px;border:1px solid #ff8ca633;border-radius:22px;background:#ffffff09}
+button{padding:12px 20px;border:0;border-radius:30px;color:white;background:linear-gradient(135deg,#ff4773,#b80b42);cursor:pointer;margin:8px;font:600 13px Poppins}
+.gift{font-size:90px;cursor:pointer;animation:bounce 1.5s infinite}
+@keyframes bounce{50%{transform:translateY(-8px)}}
+#giftMessage,#bigLove{display:none;color:#ff9fba;margin:20px}
+.photo{display:block;width:100%;max-width:320px;max-height:440px;object-fit:contain;margin:22px auto;border:4px solid #ff9bb5;border-radius:17px}
+.music{max-width:450px;margin:20px auto;padding:18px;border:1px solid #ff799944;border-radius:18px}
+audio{display:block;width:100%;margin:18px auto}
+input[type=range]{width:90%;accent-color:#ff4773}
+#percent{font-size:42px;color:#ff789c}
+.letter{display:none;max-width:600px;margin:20px auto;padding:22px;text-align:left;background:#fff0f4;color:#86163d;border-radius:15px;line-height:2}
+.letter p{color:#86163d}
+#bigLove{font-size:clamp(35px,8vw,58px);font-weight:bold;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.heart{position:fixed;bottom:-40px;pointer-events:none;animation:float 4s linear forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+footer{padding:30px;color:#d69aaa;font-size:12px}
 </style>
 </head>
-
 <body>
 
 <header>
-  <p style="letter-spacing:4px;font-size:11px">A LITTLE SURPRISE MADE WITH LOVE</p>
-  <h1>Hey, Handsome! ❤️</h1>
-  <p class="subtitle">
-    A little corner of the internet, made to bring a smile to your face.
-    Every little detail is here to make you feel special. 💌
-  </p>
-  <div class="tag">🎁 This Gift Is For Hussnain Shah 💖</div>
+<p style="letter-spacing:3px">A LITTLE SURPRISE MADE WITH LOVE</p>
+<h1>Hey, Handsome! ❤️</h1>
+<p>A little website made to bring a smile to your face. 💌</p>
+<div class="tag">🎁 This Gift Is For Hussnain Shah 💖</div>
 </header>
 
 <section>
-  <h2>Your Little Gift 🎁</h2>
-  <p>Tap the gift box to discover your surprise!</p>
-
-  <div class="gift" id="gift" onclick="openGift()">
-    <div class="lid">
-      <div class="bow"></div>
-      <div class="bow right"></div>
-    </div>
-    <div class="box"></div>
-  </div>
-
-  <button onclick="openGift()">Open Your Gift ❤️</button>
-  <div id="giftMessage">
-    Surprise! 🎉 You deserve all the happiness in the world! 💗
-  </div>
+<h2>Your Little Gift 🎁</h2>
+<p>Tap the gift for your surprise!</p>
+<div class="gift" onclick="openGift()">🎁</div>
+<button onclick="openGift()">Open Your Gift ❤️</button>
+<p id="giftMessage">Surprise! You deserve happiness and smiles! 💗</p>
 </section>
 
 <section>
-  <h2>A Special Memory 📸</h2>
-  <p>A little picture, a lovely memory.</p>
-
-  <img
-    class="photo"
-    src="./love.jpg"
-    alt="A special memory"
-    onerror="this.style.display='none';document.getElementById('photoError').style.display='block';"
-  >
-
-  <p id="photoError" style="display:none;color:#ffb6c8">
-    Photo not loading! Please check the file name: love.jpg
-  </p>
-
-  <p style="font-family:'Great Vibes',cursive;font-size:29px;color:#ff9fba">
-    A Little Memory, A Lot of Love ❤️
-  </p>
+<h2>A Special Memory 📸</h2>
+<p>A picture to make this surprise more special.</p>
+<img class="photo"
+src="./pic.jpg.jfif"
+alt="Special memory"
+onerror="this.style.display='none';document.getElementById('photoError').style.display='block'">
+<p id="photoError" style="display:none">Picture not loading. Check the filename in GitHub.</p>
 </section>
 
 <section>
-  <h2>Our Little Soundtrack 🎶</h2>
-  <p>Press play to enjoy your special song. 💗</p>
-
-  <div class="music-card">
-    <div style="font-size:42px">🎧</div>
-    <p style="font-size:17px;color:#ffc1d1">A Song Just For You</p>
-
-    <audio controls loop preload="metadata">
-      <source src="./love.mp3" type="audio/mpeg">
-      Your browser does not support this audio.
-    </audio>
-
-    <p style="font-size:11px">
-      If the song doesn't play, check that love.mp3 is uploaded correctly.
-    </p>
-  </div>
+<h2>Our Little Soundtrack 🎶</h2>
+<p>Press play to listen to your special song.</p>
+<div class="music">
+<div style="font-size:40px">🎧</div>
+<audio controls loop preload="metadata">
+<source src="./Saiyaara%20Title%20Song%20%E2%80%A2%20Lyrics%20Short%20%F0%9F%8E%B5%20-%20Soul%20lyrics.mp3" type="audio/mpeg">
+Your browser does not support this audio.
+</audio>
+<p style="font-size:11px">Press Play to start the music.</p>
+</div>
 </section>
 
 <section>
-  <h2>How Special Are You? 💘</h2>
-  <p>Move the slider to reveal your love level!</p>
-
-  <div class="love-number" id="percent">100%</div>
-
-  <input type="range" id="slider" min="0" max="100" value="100"
-    oninput="updateLove()">
-
-  <p id="loveText">100% special, 100% unforgettable! 💖</p>
+<h2>How Special Are You? 💘</h2>
+<p>Move the slider!</p>
+<div id="percent">100%</div>
+<input type="range" min="0" max="100" value="100" oninput="updateLove(this.value)">
+<p id="loveText">100% special! 💖</p>
 </section>
 
 <section>
-  <h2>A Secret Letter 💌</h2>
-  <p>There is a little message hidden just for you.</p>
-
-  <button onclick="toggleLetter()">Open My Secret Letter 💌</button>
-
-  <div class="letter" id="letter">
-    <p>Dear Hussnain Shah, ❤️</p>
-
-    <p>
-      This little website is a reminder that you deserve happiness,
-      beautiful memories, and countless reasons to smile.
-    </p>
-
-    <p>
-      No matter how busy life gets, remember to take a moment for
-      yourself and appreciate all the beautiful things around you. ✨
-    </p>
-
-    <p>
-      I hope this little surprise brings a smile to your face
-      and makes your day a little brighter. 💗
-    </p>
-
-    <div class="signature">Made with love ❤️</div>
-  </div>
+<h2>A Secret Letter 💌</h2>
+<p>Open your little secret message.</p>
+<button onclick="toggleLetter()">Open My Letter 💌</button>
+<div class="letter" id="letter">
+<p>Dear Hussnain Shah, ❤️</p>
+<p>This little surprise is made to bring a smile to your face. You deserve happiness, lovely memories, and countless reasons to smile.</p>
+<p>May your days be filled with warmth, joy and beautiful moments. Keep smiling! 💗</p>
+<p style="text-align:right;font-family:'Great Vibes',cursive;font-size:28px">Made with love ❤️</p>
+</div>
 </section>
 
 <section>
-  <h2>One Last Surprise! 💋</h2>
-  <p>Ready for the sweetest part?</p>
-
-  <button onclick="showLove()">Click Here, Handsome ❤️</button>
-
-  <div id="bigLove">I LOVE YOU ❤️‍🔥</div>
-  <p id="surpriseText"></p>
-
-  <button onclick="celebrate()">Make It Rain Hearts 💕</button>
+<h2>One Last Surprise! 💋</h2>
+<p>Ready for the sweetest part?</p>
+<button onclick="showLove()">Click Here ❤️</button>
+<div id="bigLove">I LOVE YOU ❤️‍🔥</div>
+<p id="message"></p>
+<button onclick="hearts(30)">Make It Rain Hearts 💕</button>
 </section>
 
-<footer>
-  Made with <span>♥</span> and a little bit of magic.
-  <br>For a special person, on a special day. ✨
-</footer>
+<footer>Made with ❤️ and a little bit of magic.</footer>
 
 <script>
 function openGift(){
-  document.getElementById("gift").classList.add("open");
-  document.getElementById("giftMessage").style.display="block";
-  celebrate();
+ document.getElementById('giftMessage').style.display='block';
+ hearts(25);
 }
-
 function toggleLetter(){
-  const letter=document.getElementById("letter");
-
-  if(letter.style.display==="block"){
-    letter.style.display="none";
-  }else{
-    letter.style.display="block";
-    letter.scrollIntoView({behavior:"smooth",block:"center"});
-    createHearts(12);
-  }
+ const el=document.getElementById('letter');
+ el.style.display=el.style.display==='block'?'none':'block';
 }
-
-function updateLove(){
-  const value=Number(document.getElementById("slider").value);
-  document.getElementById("percent").textContent=value+"%";
-
-  let message;
-
-  if(value<25) message="A little love is growing! 💗";
-  else if(value<50) message="You're pretty special! 💕";
-  else if(value<75) message="Sending you lots of love! 💖";
-  else if(value<100) message="Almost infinite love! ❤️‍🔥";
-  else message="100% special, 100% unforgettable! 💖";
-
-  document.getElementById("loveText").textContent=message;
+function updateLove(v){
+ document.getElementById('percent').textContent=v+'%';
+ document.getElementById('loveText').textContent=
+ v==100?'100% special, 100% unforgettable! 💖':
+ v>=70?'Sending lots of love! ❤️':
+ v>=35?'You are pretty special! 💕':'A little love is growing! 💗';
 }
-
 function showLove(){
-  document.getElementById("bigLove").style.display="block";
-  document.getElementById("surpriseText").textContent=
-    "Hussnain Shah, this little surprise is for you! 💖";
-
-  celebrate();
-
-  document.getElementById("bigLove").scrollIntoView({
-    behavior:"smooth",block:"center"
-  });
+ document.getElementById('bigLove').style.display='block';
+ document.getElementById('message').textContent='Hussnain Shah, this surprise is for you! 💖';
+ hearts(35);
 }
-
-function createHearts(amount=20){
-  const symbols=["❤️","💖","💕","💗","💘","💋","✨"];
-
-  for(let i=0;i<amount;i++){
-    const heart=document.createElement("div");
-    heart.className="heart";
-    heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-    heart.style.left=Math.random()*100+"vw";
-    heart.style.fontSize=(16+Math.random()*20)+"px";
-    heart.style.animationDuration=(3+Math.random()*3)+"s";
-
-    document.body.appendChild(heart);
-    setTimeout(()=>heart.remove(),6500);
-  }
+function hearts(n){
+ const icons=['❤️','💖','💕','💗','💘','✨'];
+ for(let i=0;i<n;i++){
+  const e=document.createElement('span');
+  e.className='heart';
+  e.textContent=icons[Math.floor(Math.random()*icons.length)];
+  e.style.left=Math.random()*100+'vw';
+  e.style.fontSize=(18+Math.random()*20)+'px';
+  e.style.animationDuration=(3+Math.random()*3)+'s';
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),6500);
+ }
 }
-
-function celebrate(){
-  createHearts(30);
-}
-
-setInterval(()=>createHearts(2),2200);
+setInterval(()=>hearts(2),2500);
 </script>
-
 </body>
 </html>
